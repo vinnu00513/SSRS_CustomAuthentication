@@ -1,0 +1,21 @@
+<!-- RSReportServer.config snippets -->
+<Authentication>
+  <AuthenticationTypes>
+    <Custom/>
+  </AuthenticationTypes>
+  <EnableAuthUI>true</EnableAuthUI>
+</Authentication>
+
+<Security>
+  <Extension Name="ThirdPartyAuth" Type="SSRSOidcAuth.CustomSecurity, SSRSOidcAuth"/>
+</Security>
+
+<Authorization>
+  <Extension Name="CustomAuthorization" Type="SSRSOidcAuth.CustomAuthorization, SSRSOidcAuth"/>
+</Authorization>
+
+<UI>
+  <CustomSecurityUI>
+    <LogonPage>Logon.aspx</LogonPage>
+  </CustomSecurityUI>
+</UI>

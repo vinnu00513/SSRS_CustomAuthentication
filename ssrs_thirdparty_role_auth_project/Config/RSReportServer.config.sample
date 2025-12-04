@@ -1,0 +1,23 @@
+<!-- Add or modify the following sections in your RSReportServer.config -->
+<Configuration>
+  <Authentication>
+    <AuthenticationTypes>
+      <Custom/>
+    </AuthenticationTypes>
+    <EnableAuthUI>true</EnableAuthUI>
+  </Authentication>
+
+  <Security>
+    <Extension Name="ThirdPartyAuth" Type="CustomSSRSAuth.CustomSecurity, CustomSSRSAuth"/>
+  </Security>
+
+  <Authorization>
+    <Extension Name="CustomAuthorization" Type="CustomSSRSAuth.CustomAuthorization, CustomSSRSAuth"/>
+  </Authorization>
+
+  <UI>
+    <CustomSecurityUI>
+      <LogonPage>Logon.aspx</LogonPage>
+    </CustomSecurityUI>
+  </UI>
+</Configuration>

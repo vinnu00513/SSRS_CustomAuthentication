@@ -1,0 +1,6 @@
+<!-- Grant FullTrust to the assembly path -->
+<PolicyLevel>
+  <CodeGroup class="UnionCodeGroup" version="1" PermissionSetName="FullTrust" Name="SSRSOidcAuth" Description="Grant FullTrust to OIDC auth assembly">
+    <IMembershipCondition class="UrlMembershipCondition" version="1" Url="C:\Program Files\Microsoft SQL Server\MSRS15.MSSQLSERVER\Reporting Services\ReportServer\bin\SSRSOidcAuth.dll"/>
+  </CodeGroup>
+</PolicyLevel>

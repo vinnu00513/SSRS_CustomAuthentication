@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>SSRSOidcAuth</AssemblyName>
+    <RootNamespace>SSRSOidcAuth</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.IdentityModel" />
+    <!-- Add additional references via NuGet in Visual Studio if needed -->
+  </ItemGroup>
+</Project>

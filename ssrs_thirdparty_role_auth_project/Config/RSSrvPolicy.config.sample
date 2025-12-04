@@ -1,0 +1,6 @@
+<!-- Add a CodeGroup entry to grant FullTrust to your assembly path -->
+<PolicyLevel>
+  <CodeGroup class="UnionCodeGroup" version="1" PermissionSetName="FullTrust" Name="CustomSSRSAuth" Description="Custom SSRS Auth">
+    <IMembershipCondition class="UrlMembershipCondition" version="1" Url="C:\Program Files\Microsoft SQL Server\MSRS15.MSSQLSERVER\Reporting Services\ReportServer\bin\CustomSSRSAuth.dll"/>
+  </CodeGroup>
+</PolicyLevel>
